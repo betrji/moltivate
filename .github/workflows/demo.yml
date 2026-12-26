@@ -63,7 +63,7 @@ jobs:
       # Public hosting stays off until the repository owner selects it.
       - name: Prepare optional Pages deployment artifact
         if: ${{ github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && vars.DEMO_DEPLOY_TARGET == 'github-pages' }}
-        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: dist/
